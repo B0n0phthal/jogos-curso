@@ -2,7 +2,7 @@
    Estratégia: o app abre sempre do que está guardado no aparelho (cache primeiro),
    sem esperar a rede. Versões novas chegam quando este arquivo muda: o navegador
    baixa tudo em segundo plano e o app avisa "Versão nova pronta". */
-const VERSION = 'v1-2026-12-24';
+const VERSION = 'rv-2026-12-24';
 const PFX = 'jogo-maraberto-';   // TROCAR junto com TEMA.cache em tema.js
 const CACHE = PFX + VERSION;
 const CORE = ['./index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png'];
